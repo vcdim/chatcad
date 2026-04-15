@@ -1,0 +1,10 @@
+[project]
+name = "chatcad"
+version = "0.1.0"
+description = "FreeCAD plugin for natural language CAD modeling"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+anthropic = ["anthropic>=0.40.0"]
+openai = ["openai>=1.0.0"]
